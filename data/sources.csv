@@ -1,0 +1,7 @@
+source,series_or_ticker,description
+Banco Central do Brasil,433,Monthly IPCA
+Banco Central do Brasil,1178,Annualized Selic rate
+Banco Central do Brasil,1,USD/BRL exchange rate
+Yahoo Finance,^BVSP,Ibovespa
+Yahoo Finance,GC=F,Gold futures
+Yahoo Finance,BZ=F,Brent crude futures
